@@ -52,11 +52,11 @@ limits local dispatch; it cannot recall packets already queued in the transport
 or bound their delivery time. See COMMAND_DIAGNOSIS.md for the remaining limits.
 
 For ArduPilot multirotors, the main toolbar's flight-mode drawer now lists only
-Altitude Hold, Position Hold, Land and RTL, in that order and only when offered
+Altitude Hold, Position Hold, Auto, Guided, Land and RTL, in that order and only when offered
 by the vehicle. This is a custom resource override of the v5.1.5 toolbar
 FlightModeIndicator.qml; the active mode label, confirmation behavior and action
 handler remain standard. Mode-list editing is disabled for this restricted drawer
-so old hidden-mode settings cannot hide these four choices or reveal others.
+so old hidden-mode settings cannot hide these six choices or reveal others.
 Other firmware/vehicle classes keep the standard menu. No flight-controller
 parameters, available firmware modes, failsafes or joystick mappings are changed.
 No automated tests are run for this UI change, per the user's instruction.
