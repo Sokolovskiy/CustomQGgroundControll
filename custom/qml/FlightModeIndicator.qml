@@ -23,6 +23,8 @@ Item {
     readonly property var _herelinkFlightModes: [
         qsTranslate("ArduCopterFirmwarePlugin", "Altitude Hold"),
         qsTranslate("ArduCopterFirmwarePlugin", "Position Hold"),
+        qsTranslate("ArduCopterFirmwarePlugin", "Auto"),
+        qsTranslate("ArduCopterFirmwarePlugin", "Guided"),
         qsTranslate("ArduCopterFirmwarePlugin", "Land"),
         qsTranslate("ArduCopterFirmwarePlugin", "RTL")
     ]
